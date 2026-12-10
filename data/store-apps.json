@@ -1,6 +1,29 @@
 {
   "apps": [
     {
+      "bundleId": "coke.metropulse",
+      "id": 6843591359,
+      "name": "메트로Pulse",
+      "artist": "kangho lee",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/3e/bb/0c3ebb24-8af2-f0ae-9886-aeb520e9fa31/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/kr/app/%EB%A9%94%ED%8A%B8%EB%A1%9Cpulse/id6843591359?uo=4",
+      "genre": "Games",
+      "rating": "N/A",
+      "ratingCount": 0,
+      "version": "1.0.0",
+      "description": "도시의 맥박을 설계하세요!\nMetroPulse는 자유롭게 2·4·8차선 도로와 회전교차로를 건설하고, 다양한 3D 버스를 출고해 시민들을 수송하는 HD-2D 캐주얼 버스 & 도로망 타이쿤 게임입니다.\n\n[주요 특징]\n• 직관적인 도로 설계 & 회전교차로\n  드래그 한 번으로 정류장들을 연결하세요. 막히는 교차로에는 신호등 없는 회전교차로를 설치해 차량 흐름을 매끄럽게 뚫을 수 있습니다.\n\n• 도시 전역 4차선 · 8차선 자동 확장\n  라운드 보상으로 차선 확장을 선택하면 기존 모든 도로와 신규 도로가 한 번에 4차선·8차선(버스전용차로)으로 업그레이드됩니다.\n\n• 살아 움직이는 HD-2D 도트 도시와 6종 3D 버스\n  101 표준부터 202 급행, 303 2층버스, 404 전기버스, 505 대형, 606 리무진까지!\n  아침·낮·노을·새벽으로 바뀌는 조명과 움직이는 도트 시민 아바타를 감상하세요.\n\n• 끊임없는 도전: 콤보·피버·러시아워·VIP\n  연속 수송으로 피버 타임을 발동하고, 러시아워와 도심 페스티벌, 황금 VIP 승객을 놓치지 마세요.\n\n• 차고지 연구소 & 오늘의 챌린지\n  매 판 얻는 평판(RP)으로 버스 속도·정류장 수용량·초기 지원을 영구 강화하고, 그린밸리·리버사이드·메트로 코어 3개 도시와 매일 바뀌는 오늘의 챌린지에 도전하세요!",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4c/74/a1/4c74a16a-7a75-41f0-c650-e6709f2b3f29/01.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2c/81/2e/2c812ed4-f9b7-8df5-b0d8-1d347d949663/02.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/5e/32/805e320b-ee22-1267-c124-ff8b7b27e113/03.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/0a/f9/ec0af931-fe30-2bd9-312e-3cff46e9e5ea/04.jpg/320x480bb.jpg"
+      ],
+      "releaseDate": "2026-12-08T08:00:00Z",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
       "bundleId": "coke.fourseasoncamera.summer",
       "id": 6833264126,
       "name": "여름필름",
