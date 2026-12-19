@@ -1,6 +1,30 @@
 {
   "apps": [
     {
+      "bundleId": "coke.wakeloop",
+      "id": 6847916099,
+      "name": "Wakeloop",
+      "artist": "kangho lee",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b9/37/a8/b937a8c8-4010-9a41-0918-6ed143019f7c/AppIcon-0-0-1x_U007ephone-0-1-P3-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/kr/app/wakeloop/id6847916099?uo=4",
+      "genre": "Photo & Video",
+      "rating": "N/A",
+      "ratingCount": 0,
+      "version": "1.0.0",
+      "description": "좋아하는 동영상을 iPhone 잠금화면에서 부드럽게 움직이는 라이브 포토로 만들어 보세요.\n\nWakeloop은 동영상을 라이브 포토로 변환하는 데 꼭 필요한 기능만 담아 빠르고 깔끔하게 동작합니다.\n\n주요 기능\n• 간편한 동영상 선택 및 길이 편집: 사진 앱에서 영상을 고르고 원하는 구간만 1~5초로 자를 수 있습니다.\n• 잠금화면 모션 최적화: iOS 잠금화면에서 자연스럽게 재생되도록 프레임을 정리해 저장합니다.\n• 대표 이미지 자유 선택: 영상 속 원하는 프레임은 물론, 갤러리의 다른 사진도 대표 이미지로 지정할 수 있습니다(평생 이용권).\n• 원본에 가까운 화질, 워터마크 없음: 불필요한 로고나 화질 저하 없이 사진 앱에 바로 저장됩니다.\n• 기기 내 안전 처리: 모든 변환 작업은 서버 전송 없이 iPhone 안에서만 처리됩니다.\n\n무료 체험 & 평생 이용권\n• 첫 1회 무료 저장으로 잠금화면 모션을 직접 확인해 보세요.\n• 마음에 들었다면 구독 없이 단 한 번의 평생 이용권으로 무제한 저장과 갤러리 대표 이미지 기능을 모두 이용할 수 있습니다.",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/01/99/7f/01997f8f-7f22-af11-5758-01803846e264/01-device-bottom.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/b3/fd/dcb3fd16-9dab-4a57-3288-ef4879d687eb/02-device-top.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/65/56/64655629-929d-b958-e843-3a09702a41b7/03-two-devices.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/61/94/5e/61945e9e-88db-8d2a-e2cd-eb7589921379/04-device-bottom.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/bb/01/c1bb0150-d762-ca3e-c8ae-7ddfdd9f569d/05-no-device.png/320x480bb.jpg"
+      ],
+      "releaseDate": "2026-12-18T08:00:00Z",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
       "bundleId": "coke.metropulse",
       "id": 6843591359,
       "name": "메트로Pulse",
